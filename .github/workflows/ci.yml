@@ -25,3 +25,7 @@ jobs:
 
     - name: Pipeline Break
       run: echo "pipeline start again"
+      
+      name: Build Docker Image
+      run: docker build -t devops
+     
